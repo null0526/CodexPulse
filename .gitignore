@@ -1,0 +1,15 @@
+# Generated programs, local summaries and session preferences
+/build/
+/work/
+__pycache__/
+*.py[cod]
+*.exe
+*.lnk
+*.log
+*.sqlite*
+*.jsonl
+.env*
+STOP
+.vscode/
+.idea/
+Thumbs.db
