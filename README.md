@@ -70,3 +70,7 @@ pwsh -NoProfile -File ./build.ps1 -Test
 在 Windows 桌面会话中运行。测试使用合成记录，涵盖请求配对、日志缺失、冷启动、预警、窗口交互和看护恢复。看到 `Pulse checks passed` 即为通过。将 `-Test` 换成 `-Capture` 还会在 `build/ui-check/` 生成演示截图。
 
 从 [CodexPulse.pyw](src/CodexPulse.pyw) 进入程序。[pulse.py](src/pulse.py) 读取轮次和用量，[tracepulse.py](src/tracepulse.py) 匹配请求与协议事件，[PulseUI.cs](src/PulseUI.cs) 绘制 WPF 窗口，[lifecycle.py](src/lifecycle.py) 负责可选的登录联动。修改后先关窗再重新构建。
+
+### 开源许可
+
+本项目采用 [MIT 许可证](LICENSE)。
